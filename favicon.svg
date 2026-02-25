@@ -1,0 +1,11 @@
+<!-- favicon.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e34949"/>
+      <stop offset="1" stop-color="#8b0000"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4C26 16 14 26 14 38c0 9.94 8.06 18 18 18s18-8.06 18-18C50 26 38 16 32 4z" fill="url(#g)"/>
+  <circle cx="26" cy="28" r="6" fill="#ffffff" opacity="0.18"/>
+</svg>
